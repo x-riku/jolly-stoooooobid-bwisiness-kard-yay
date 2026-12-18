@@ -14,13 +14,29 @@ Our NFC antenna(25x48mm)
 
 
 
-BOM Total Cost:
-<img width="1504" height="511" alt="image" src="https://github.com/user-attachments/assets/091ede6a-d344-470d-a3d2-dd8122929605" />
-
+| Part | Cost |
+| :--- | ---: |
+| Via Covering | $0.00 |
+| Special Offer (PCB) | $4.00 |
+| Setup Fee | $25.75 |
+| Stencil | $8.27 |
+| Panel | $0.00 |
+| Large Size | $0.00 |
+| Components (4 items) | $3.26 |
+| Feeders Loading fee | $6.20 |
+| SMT Assembly | $0.27 |
+| Packaging fee | $0.50 |
+| PCB Build Time (24 hours) | $0.00 |
+| Assembly Build Time (3 - 4 days) | $0.00 |
+| **Total** | **$48.25** |
 
 
 Enjoy my masterpiece of PURE stupidty!
 
+
+
+Schematic:
+<img width="1049" height="712" alt="image" src="https://github.com/user-attachments/assets/34c27c8b-32ed-4f7d-a82d-cb35dcbc4653" />
 
 
 PCB:
@@ -35,14 +51,12 @@ PCB:
 
 
 
-
 3D View(Back):
 <img width="657" height="470" alt="image" src="https://github.com/user-attachments/assets/9dac0f2a-0bc0-4244-9cb1-2789ca079517" />
 
 
 
 
-Schematic:
-<img width="1049" height="712" alt="image" src="https://github.com/user-attachments/assets/34c27c8b-32ed-4f7d-a82d-cb35dcbc4653" />
+
 
 
