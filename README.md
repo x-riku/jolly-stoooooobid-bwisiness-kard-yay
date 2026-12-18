@@ -36,10 +36,12 @@ Enjoy my masterpiece of PURE stupidty!
 
 
 Schematic:
+
 <img width="1049" height="712" alt="image" src="https://github.com/user-attachments/assets/34c27c8b-32ed-4f7d-a82d-cb35dcbc4653" />
 
 
 PCB:
+
 <img width="716" height="434" alt="image" src="https://github.com/user-attachments/assets/ade85106-4461-4490-9e3a-ce5751f080a6" />
 
 
