@@ -13,3 +13,16 @@ Our NFC antenna(25x48mm)
 
 
 Enjoy my masterpiece of PURE stupidty!
+<img width="716" height="434" alt="image" src="https://github.com/user-attachments/assets/ade85106-4461-4490-9e3a-ce5751f080a6" />
+
+
+<img width="608" height="451" alt="image" src="https://github.com/user-attachments/assets/48992881-8a25-498b-bc01-6a6b2e8764b3" />
+
+
+
+<img width="657" height="470" alt="image" src="https://github.com/user-attachments/assets/9dac0f2a-0bc0-4244-9cb1-2789ca079517" />
+
+
+<img width="1049" height="712" alt="image" src="https://github.com/user-attachments/assets/34c27c8b-32ed-4f7d-a82d-cb35dcbc4653" />
+
+
